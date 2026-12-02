@@ -1,0 +1,25 @@
+{
+  "spec": "2.0",
+  "mod_id": "VolumetricPadSteam",
+  "name": "Volumetric Pad Steam",
+  "author": "ksp2 redux Volumetric Ground FX project",
+  "description": "Large, dense launch-pad steam banks that roll out of both flame-trench exits while the engines burn and linger as a low cloud afterwards. The cloud model is ported from the KSP1 mod Volumetric Ground FX by Warnix (MIT licence, see LICENSE-VolumetricGroundFX.txt).",
+  "source": "",
+  "version": "0.8.1",
+  "version_check": "",
+  "ksp2_version": {
+    "min": "*",
+    "max": "*"
+  },
+  "dependencies": [
+    {
+      "id": "SpaceWarp2",
+      "version": {
+        "min": "2.0.0",
+        "max": "*"
+      }
+    }
+  ],
+  "conflicts": [],
+  "main_assembly": "VolumetricPadSteam.dll"
+}

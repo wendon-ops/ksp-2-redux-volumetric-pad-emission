@@ -1,0 +1,11 @@
+Volumetric Pad Steam - building padsteam.bundle (the ray-march shader)
+
+1. In your open Unity project (Unity 6000.6.8f1, URP template), unzip this archive INTO the project folder so that
+   you get   <project>/Assets/PadSteam/PadSteamVolume.shader   and   <project>/Assets/Editor/PadSteamBuild.cs
+   (Easiest: in Unity's Project window right-click "Assets" > Show in Explorer, go up one level, and extract here.)
+2. Click back into Unity. It imports the files and compiles for a few seconds. Open the Console tab (next to Project).
+   Any red error text: copy it to Claude.
+3. Optional check: menu  Tools > Pad Steam > Create Test Cloud In Scene.  A lumpy white/grey cloud should appear in the Scene view.
+4. Menu  Tools > Pad Steam > Build Bundle.  A folder opens with padsteam.bundle in it.
+5. Copy padsteam.bundle into  <Redux>\mods\VolumetricPadSteam\  (next to VolumetricPadSteam.dll), with the 0.8.0 DLL installed.
+6. Launch the game. The log should say "ray-marched volumetric drawing is on".

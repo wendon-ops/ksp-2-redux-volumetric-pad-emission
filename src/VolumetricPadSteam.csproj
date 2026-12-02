@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Build against the real game:   dotnet build -c Release -p:KSP2Dir="C:\path\to\Redux install"
+    (KSP2Dir is the folder that contains KSP2_x64.exe and KSP2_x64_Data.)
+    Without KSP2Dir it builds against the reference stubs in ../tools/stubs/out (what the prebuilt DLL used).
+  -->
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>VolumetricPadSteam</AssemblyName>
+    <RootNamespace>VolumetricPadSteam</RootNamespace>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <Version>0.8.1</Version>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <ManagedDir Condition="'$(KSP2Dir)' != ''">$(KSP2Dir)/KSP2_x64_Data/Managed</ManagedDir>
+    <ManagedDir Condition="'$(KSP2Dir)' == ''">$(MSBuildThisFileDirectory)../tools/stubs/out</ManagedDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(ManagedDir)/Ksp2Redux.dll" Private="false" />
+    <Reference Include="$(ManagedDir)/UnityEngine*.dll" Private="false" />
+  </ItemGroup>
+
+</Project>

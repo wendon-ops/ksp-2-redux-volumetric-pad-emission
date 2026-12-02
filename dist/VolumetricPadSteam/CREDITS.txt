@@ -1,0 +1,20 @@
+Volumetric Pad Steam - credits
+
+The steam cloud model in this mod (src/PadCloud.cs, and the way the cloud is fed, grounded, faded and lingers in
+src/SteamDriver.cs) is a C# port of ideas and code from the KSP1 mod
+
+    Volumetric Ground FX (GroundBlastFx) by Warnix
+    Copyright (c) 2026 Warnix
+    MIT licence - the full text is in LICENSE-VolumetricGroundFX.txt, next to this file.
+
+Specifically, from Source/GroundBlastFx/Physics/PadPuffs.cs (puffs leave the outlets at jet speed, are braked by the air,
+swell and spread, stay sitting on the ground, thin out when the jet stops feeding the cloud, and the most hidden old
+puff is dropped when the cloud is full), from CloudFrontModel.cs (the cut-off fade and dissipation idea), and from the
+steam colours and lighting split in GroundVolume.shader. VGFX's own ray-marched shader is not used: this mod draws the
+puffs as lit billboards.
+
+The KSP1 mod's CREDITS.md also lists the published techniques behind its rendering: Schneider and Vos, "The Real-time
+Volumetric Cloudscapes of Horizon Zero Dawn" (SIGGRAPH 2015); Wrenninge et al., "Oz: The Great and Volumetric"
+(SIGGRAPH 2013); the Henyey-Greenstein phase function; Perlin and Worley noise; Stam, "Stable Fluids" (SIGGRAPH 1999).
+
+Thanks to Warnix for releasing it under the MIT licence.
